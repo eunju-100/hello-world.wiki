@@ -78,9 +78,9 @@
 프로그래밍 코드만 넣는 것은 아니고... 뭔가 강조하고 싶을 때 많이 사용합니다.
 ```이런식으로 사용해요```
 
-''' python
+``` python
 print("hello world")
-'''
+```
 
 ``` c++
 #include <iostream>
